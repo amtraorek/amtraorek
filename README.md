@@ -43,7 +43,7 @@ Capa de seguridad de CoreLab con **Wazuh SIEM y 13 agentes monitorizados**, adem
 
 `Wazuh` · `Proxmox VE` · `Debian` · `OPNsense` · `Windows 11` · `FreeBSD`
 
-### [tecnure-serveis — Infraestructura IT para Grup Alimentari Guissona](https://github.com/amtraorek/tecnure-serveis)
+### [Tecnure Serveis — Infraestructura IT para Grup Alimentari Guissona](https://github.com/amtraorek/tecnure-serveis)
 
 > **Finalizado** · *Proyecto académico · Nota: 10/10*
 
