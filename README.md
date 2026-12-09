@@ -3,16 +3,12 @@
 </p>
 
 <p align="center">
-  <b>Estudiante de Administración de Sistemas Informáticos en Red (ASIR)</b><br>
-  Técnico en Sistemas Microinformáticos y Redes (SMR) · Barcelona<br>
-  <i>Construyendo infraestructura segura con proyectos reales y aprendizaje continuo.</i>
+  <strong>Técnico en Sistemas Microinformáticos y Redes (SMR)</strong><br>
+  Estudiante de ASIR · Barcelona
 </p>
 
 <p align="center">
-  <a href="https://www.amtraorek.es"><img src="https://img.shields.io/badge/amtraorek.es-e0a83a?style=flat-square&logo=googlechrome&logoColor=111111" alt="amtraorek.es"></a>
-  <a href="https://linkedin.com/in/amtraorek"><img src="https://img.shields.io/badge/LinkedIn-amtraorek-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="https://bsky.app/profile/amtraorek.bsky.social"><img src="https://img.shields.io/badge/Bluesky-@amtraorek-0085ff?style=flat-square&logo=bluesky&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Barcelona-España-c60b1e?style=flat-square&logo=googlemaps&logoColor=white"/>
+  <a href="https://www.amtraorek.es/">Web</a> · <a href="https://linkedin.com/in/amtraorek">LinkedIn</a>
 </p>
 
 ---
