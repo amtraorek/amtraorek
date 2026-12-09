@@ -25,6 +25,34 @@ Actualmente desarrollo [SecOps Lab](https://github.com/amtraorek/secops-lab) y [
 
 ---
 
+## Proyectos
+
+### [CoreLab — Laboratorio de infraestructura self-hosted](https://github.com/amtraorek/corelab)
+
+> **Activo** · *En desarrollo*
+
+Homelab sobre **Proxmox VE** con **12 contenedores LXC, 3 máquinas virtuales y 16 servicios** de red, seguridad, almacenamiento y monitorización. Incluye copias diarias con Proxmox Backup Server.
+
+`Proxmox VE` · `Docker` · `LXC` · `AdGuard Home` · `BIND9` · `Nginx Proxy Manager` · `Prometheus` · `Grafana` · `Uptime Kuma` · `Vaultwarden`
+
+### [SecOps Lab — Operaciones de seguridad sobre CoreLab](https://github.com/amtraorek/secops-lab)
+
+> **Activo** · *En desarrollo*
+
+Capa de seguridad de CoreLab con **Wazuh SIEM y 13 agentes monitorizados**, además de una red aislada para pruebas controladas.
+
+`Wazuh` · `Proxmox VE` · `Debian` · `OPNsense` · `Windows 11` · `FreeBSD`
+
+### [tecnure-serveis — Infraestructura IT para Grup Alimentari Guissona](https://github.com/amtraorek/tecnure-serveis)
+
+> **Finalizado** · *Proyecto académico · Nota: 10/10*
+
+Caso académico de infraestructura IT para **Grup Alimentari Guissona**: Active Directory, DNS, Nextcloud, WordPress, correo, copias de seguridad, monitorización y un SOC básico con Wazuh, Suricata y Fail2ban.
+
+`Raspberry Pi` · `Docker` · `Wazuh SIEM` · `Suricata` · `Fail2ban` · `WireGuard` · `AWS`
+
+---
+
 ## Stack tecnológico
 
 ### Cloud
@@ -51,34 +79,6 @@ Actualmente desarrollo [SecOps Lab](https://github.com/amtraorek/secops-lab) y [
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-
----
-
-## Proyectos
-
-### [SecOps Lab — Operaciones de seguridad sobre CoreLab](https://github.com/amtraorek/secops-lab)
-
-> **Activo** · *En desarrollo*
-
-Capa de seguridad de CoreLab con **Wazuh SIEM y 13 agentes monitorizados**, además de una red aislada para pruebas controladas.
-
-`Wazuh` · `Proxmox VE` · `Debian` · `OPNsense` · `Windows 11` · `FreeBSD`
-
-### [CoreLab — Laboratorio de infraestructura self-hosted](https://github.com/amtraorek/corelab)
-
-> **Activo** · *En desarrollo*
-
-Homelab sobre **Proxmox VE** con **12 contenedores LXC, 3 máquinas virtuales y 16 servicios** de red, seguridad, almacenamiento y monitorización. Incluye copias diarias con Proxmox Backup Server.
-
-`Proxmox VE` · `Docker` · `LXC` · `AdGuard Home` · `BIND9` · `Nginx Proxy Manager` · `Prometheus` · `Grafana` · `Uptime Kuma` · `Vaultwarden`
-
-### [tecnure-serveis — Infraestructura IT para Grup Alimentari Guissona](https://github.com/amtraorek/tecnure-serveis)
-
-> **Finalizado** · *Proyecto académico · Nota: 10/10*
-
-Caso académico de infraestructura IT para **Grup Alimentari Guissona**: Active Directory, DNS, Nextcloud, WordPress, correo, copias de seguridad, monitorización y un SOC básico con Wazuh, Suricata y Fail2ban.
-
-`Raspberry Pi` · `Docker` · `Wazuh SIEM` · `Suricata` · `Fail2ban` · `WireGuard` · `AWS`
 
 ---
 
