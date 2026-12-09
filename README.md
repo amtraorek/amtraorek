@@ -101,8 +101,6 @@ Editor web inspirado en **CTSS RUNOFF**, con vista previa en directo. Desplegado
 ---
 ## Contacto
 
-Si quieres hablar sobre **Cloud Computing, Infraestructura, Ciberseguridad** o colaborar en algún proyecto, no dudes en contactar conmigo.
-
 <p align="center">
 
 <a href="https://linkedin.com/in/amtraorek">
