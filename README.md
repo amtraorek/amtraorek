@@ -8,7 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.amtraorek.es/">Web</a> · <a href="https://linkedin.com/in/amtraorek">LinkedIn</a>
+  <a href="https://www.amtraorek.es/"><img src="https://img.shields.io/badge/amtraorek.es-e0a83a?style=flat-square&logo=googlechrome&logoColor=111111" alt="Web"></a>
+  <a href="https://linkedin.com/in/amtraorek"><img src="https://img.shields.io/badge/LinkedIn-amtraorek-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ---
