@@ -84,16 +84,16 @@ Caso académico de infraestructura IT para **Grup Alimentari Guissona**: Active 
 
 ## Certificaciones
 
-| Estado | Certificación | Emisor | Fecha | Verificación |
-|---|---|---|---|---|
-| ✅ Completada | CCST Cybersecurity | Cisco | Mayo 2026 | [Credly](https://www.credly.com/users/amtraorek) |
-| ✅ Completada | SC-900 — Fundamentos de Seguridad, Cumplimiento e Identidad | Microsoft | Marzo 2026 | [Credly](https://www.credly.com/users/amtraorek) |
-| ✅ Completada | AI-900 — Fundamentos de Azure AI | Microsoft | Marzo 2026 | [Credly](https://www.credly.com/users/amtraorek) |
-| ✅ Completada | AZ-900 — Fundamentos de Azure | Microsoft | Agosto 2026 | [Microsoft Learn](https://learn.microsoft.com/es-es/users/amtraorek/credentials/a4b383e64de4234d) |
-| ⏳ En preparación | AWS Certified Cloud Practitioner | AWS | — | [Certificación](https://aws.amazon.com/certification/certified-cloud-practitioner/) |
+| Certificación | Emisor | Fecha | Verificación |
+|---|---|---|---|
+| AZ-900 — Fundamentos de Azure | Microsoft | Agosto 2026 | [Ver credencial](https://learn.microsoft.com/api/credentials/share/es-es/amtraorek/A4B383E64DE4234D?sharingId=4CA9C9D08D1FD711) |
+| CCST Cybersecurity | Cisco | Mayo 2026 | [Ver credencial](https://www.credly.com/badges/b6acdac5-c6cd-4d57-9373-48c54c740f8d/public_url) |
+| SC-900 — Fundamentos de Seguridad, Cumplimiento e Identidad | Microsoft | Marzo 2026 | [Ver credencial](https://www.credly.com/badges/ab2918d6-1fc7-4e89-84c1-2ff1ecb1fd17/public_url) |
+| AI-900 — Fundamentos de Azure AI | Microsoft | Marzo 2026 | [Ver credencial](https://www.credly.com/badges/35fc4239-35d3-4ff5-b754-9cd76313f89f/public_url) |
+
+**En preparación:** [AWS Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/).
 
 ---
-
 ## Contacto
 
 Si quieres hablar sobre **Cloud Computing, Infraestructura, Ciberseguridad** o colaborar en algún proyecto, no dudes en contactar conmigo.
@@ -108,8 +108,8 @@ Si quieres hablar sobre **Cloud Computing, Infraestructura, Ciberseguridad** o c
   <img src="https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo">
 </a>
 
-<a href="https://github.com/amtraorek">
-  <img src="https://img.shields.io/badge/GitHub-amtraorek-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+<a href="https://www.amtraorek.es">
+  <img src="https://img.shields.io/badge/Web-amtraorek.es-e0a83a?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Web personal">
 </a>
 
 </p>
