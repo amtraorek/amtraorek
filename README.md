@@ -51,6 +51,14 @@ Caso académico de infraestructura IT para **Grup Alimentari Guissona**: Active 
 
 `Raspberry Pi` · `Docker` · `Wazuh SIEM` · `Suricata` · `Fail2ban` · `WireGuard` · `AWS`
 
+### [RUNOFF — Editor web y análisis de tráfico](https://github.com/amtraorek/runoff)
+
+> **Finalizado** · *Proyecto académico en equipo*
+
+Editor web inspirado en **CTSS RUNOFF**, con vista previa en directo. Desplegado en **Cloudflare Pages**, con un caso de análisis de peticiones HTTP registradas en **Workers KV**.
+
+`JavaScript` · `Cloudflare Pages` · `Pages Functions` · `Workers KV` · [Ver demo](https://runoff.pages.dev/)
+
 ---
 
 ## Stack tecnológico
