@@ -24,21 +24,23 @@ Actualmente desarrollo [SecOps Lab](https://github.com/amtraorek/secops-lab) y [
 
 ## Proyectos
 
-### [CoreLab — Laboratorio de infraestructura self-hosted](https://github.com/amtraorek/corelab)
+### [CoreLab — Homelab y monitorización externa](https://github.com/amtraorek/corelab)
 
 > **Activo** · *En desarrollo*
 
-Homelab sobre **Proxmox VE** con **12 contenedores LXC, 3 máquinas virtuales y 16 servicios** de red, seguridad, almacenamiento y monitorización. Incluye copias diarias con Proxmox Backup Server.
+Homelab sobre **Proxmox VE** con servicios de red, almacenamiento y monitorización. Uso **OPNsense** para separar las redes y **Proxmox Backup Server** para las copias diarias. Desde una VM en **Google Cloud**, Uptime Kuma comprueba por Tailscale si los servicios privados siguen accesibles.
 
-`Proxmox VE` · `Docker` · `LXC` · `AdGuard Home` · `BIND9` · `Nginx Proxy Manager` · `Prometheus` · `Grafana` · `Uptime Kuma` · `Vaultwarden`
+`Proxmox VE` · `LXC` · `OPNsense` · `Tailscale` · `Google Cloud` · `Uptime Kuma`
 
-### [SecOps Lab — Operaciones de seguridad sobre CoreLab](https://github.com/amtraorek/secops-lab)
+[Ver el estado de CoreLab](https://uptime.amtraorek.es/status/infraestructura)
+
+### [SecOps Lab — Monitorización de seguridad con Wazuh](https://github.com/amtraorek/secops-lab)
 
 > **Activo** · *En desarrollo*
 
-Capa de seguridad de CoreLab con **Wazuh SIEM y 13 agentes monitorizados**, además de una red aislada para pruebas controladas.
+Monté **Wazuh** para investigar alertas de los equipos de CoreLab. También incorporé una VM en **Google Compute Engine** que envía sus registros SSH a Wazuh y usa **Fail2ban** para bloquear intentos repetidos de acceso. Documenté el despliegue y exporté el dashboard de alertas SSH en **NDJSON**.
 
-`Wazuh` · `Proxmox VE` · `Debian` · `OPNsense` · `Windows 11` · `FreeBSD`
+`Wazuh` · `Google Compute Engine` · `Fail2ban` · `Debian` · `OPNsense`
 
 ### [Tecnure Serveis — Infraestructura IT para Grup Alimentari Guissona](https://github.com/amtraorek/tecnure-serveis)
 
@@ -64,6 +66,7 @@ Editor web inspirado en **CTSS RUNOFF**, con vista previa en directo. Desplegado
 
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
 ### Infraestructura y sistemas
 
@@ -99,20 +102,17 @@ Editor web inspirado en **CTSS RUNOFF**, con vista previa en directo. Desplegado
 **En preparación:** [AWS Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/).
 
 ---
+
 ## Contacto
 
 <p align="center">
-
-<a href="https://linkedin.com/in/amtraorek">
-  <img src="https://img.shields.io/badge/LinkedIn-amtraorek-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-
-<a href="mailto:amtraorek@gmail.com">
-  <img src="https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo">
-</a>
-
-<a href="https://www.amtraorek.es">
-  <img src="https://img.shields.io/badge/Web-amtraorek.es-e0a83a?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Web personal">
-</a>
-
+  <a href="https://linkedin.com/in/amtraorek">
+    <img src="https://img.shields.io/badge/LinkedIn-amtraorek-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:amtraorek@gmail.com">
+    <img src="https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo">
+  </a>
+  <a href="https://www.amtraorek.es/">
+    <img src="https://img.shields.io/badge/Web-amtraorek.es-e0a83a?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Web personal">
+  </a>
 </p>
