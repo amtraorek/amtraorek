@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme-hero-minimal.gif" alt="Amadou Traore Keita — Cloud, Ciberseguridad e Infraestructura" width="100%">
+  <img src="./assets/readme-hero-minimal.svg" alt="Amadou Traore Keita — Cloud, Ciberseguridad e Infraestructura" width="100%">
 </p>
 
 <p align="center">
@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.amtraorek.es/"><img src="https://img.shields.io/badge/amtraorek.es-e0a83a?style=flat-square&logo=googlechrome&logoColor=111111" alt="Web"></a>
-  <a href="https://linkedin.com/in/amtraorek"><img src="https://img.shields.io/badge/LinkedIn-amtraorek-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.amtraorek.es/"><img src="https://img.shields.io/badge/amtraorek.es-121821?style=flat-square&logo=googlechrome&logoColor=f2b640" alt="Web"></a>
+  <a href="https://linkedin.com/in/amtraorek"><img src="https://img.shields.io/badge/LinkedIn-121821?style=flat-square&logo=linkedin&logoColor=f2b640" alt="LinkedIn"></a>
 </p>
 
 ---
@@ -18,15 +18,34 @@
 
 Soy técnico en **Sistemas Microinformáticos y Redes (SMR)** y estudiante de **Administración de Sistemas Informáticos en Red (ASIR)**. Me centro en sistemas, redes, cloud y ciberseguridad, y desarrollo experiencia práctica construyendo laboratorios y proyectos de infraestructura.
 
-Actualmente desarrollo [SecOps Lab](https://github.com/amtraorek/secops-lab) y [CoreLab](https://github.com/amtraorek/corelab), y mantengo [Tecnure Serveis](https://github.com/amtraorek/tecnure-serveis), un proyecto académico de infraestructura IT.
+Actualmente desarrollo [SecOps Lab](https://github.com/amtraorek/secops-lab) y [CoreLab](https://github.com/amtraorek/corelab), y mantengo [Tecnure Serveis](https://github.com/amtraorek/tecnure-serveis), un proyecto académico simulado de infraestructura IT.
+
+---
+
+## Logros
+
+- **CatSkills 2027 · Skill 39 — Administración de sistemas informáticos en red** — Clasificado para la competición autonómica en la prueba eliminatoria.
+- **Matrícula de honor en SMR** — Técnico en Sistemas Microinformáticos y Redes.
 
 ---
 
 ## Proyectos
 
+### [SecOps Lab — Monitorización de seguridad con Wazuh](https://github.com/amtraorek/secops-lab)
+
+> **Activo** · *En desarrollo*
+
+**14 agentes Wazuh · Detección de intentos SSH reales**
+
+Monitorizo con **Wazuh** las alertas de los equipos de CoreLab. Incorporé una VM en **Google Compute Engine** que envía sus registros SSH a Wazuh y usa **Fail2ban** para bloquear intentos repetidos de acceso. Documenté el despliegue y exporté el dashboard de alertas SSH en **NDJSON**.
+
+`Wazuh` · `Google Compute Engine` · `Fail2ban` · `Debian` · `OPNsense`
+
 ### [CoreLab — Homelab y monitorización externa](https://github.com/amtraorek/corelab)
 
 > **Activo** · *En desarrollo*
+
+**13 LXC · 3 VM · 17 servicios**
 
 Homelab sobre **Proxmox VE** con servicios de red, almacenamiento y monitorización. Uso **OPNsense** para separar las redes y **Proxmox Backup Server** para las copias diarias. Desde una VM en **Google Cloud**, Uptime Kuma comprueba por Tailscale si los servicios privados siguen accesibles.
 
@@ -34,19 +53,11 @@ Homelab sobre **Proxmox VE** con servicios de red, almacenamiento y monitorizaci
 
 [Ver el estado de CoreLab](https://uptime.amtraorek.es/status/infraestructura)
 
-### [SecOps Lab — Monitorización de seguridad con Wazuh](https://github.com/amtraorek/secops-lab)
-
-> **Activo** · *En desarrollo*
-
-Monté **Wazuh** para investigar alertas de los equipos de CoreLab. También incorporé una VM en **Google Compute Engine** que envía sus registros SSH a Wazuh y usa **Fail2ban** para bloquear intentos repetidos de acceso. Documenté el despliegue y exporté el dashboard de alertas SSH en **NDJSON**.
-
-`Wazuh` · `Google Compute Engine` · `Fail2ban` · `Debian` · `OPNsense`
-
 ### [Tecnure Serveis — Infraestructura IT para Grup Alimentari Guissona](https://github.com/amtraorek/tecnure-serveis)
 
-> **Finalizado** · *Proyecto académico · Nota: 10/10*
+> **Finalizado** · *Proyecto académico simulado · Nota: 10/10*
 
-Caso académico de infraestructura IT para **Grup Alimentari Guissona**: Active Directory, DNS, Nextcloud, WordPress, correo, copias de seguridad, monitorización y un SOC básico con Wazuh, Suricata y Fail2ban.
+Caso académico simulado de infraestructura IT inspirado en **bonÀrea (Grup Alimentari Guissona)**: Active Directory, DNS, Nextcloud, WordPress, correo, copias de seguridad, monitorización y un SOC básico con Wazuh, Suricata y Fail2ban.
 
 `Raspberry Pi` · `Docker` · `Wazuh SIEM` · `Suricata` · `Fail2ban` · `WireGuard` · `AWS`
 
@@ -64,29 +75,29 @@ Editor web inspirado en **CTSS RUNOFF**, con vista previa en directo. Desplegado
 
 ### Cloud
 
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-121821?style=flat-square&logo=amazonwebservices&logoColor=f2b640)
+![Microsoft Azure](https://img.shields.io/badge/Azure-121821?style=flat-square&logo=microsoftazure&logoColor=f2b640)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-121821?style=flat-square&logo=googlecloud&logoColor=f2b640)
 
 ### Infraestructura y sistemas
 
-![Proxmox VE](https://img.shields.io/badge/Proxmox%20VE-E57000?style=flat-square&logo=proxmox&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111)
-![Active Directory](https://img.shields.io/badge/Active%20Directory-005A9C?style=flat-square&logo=microsoft&logoColor=white)
+![Proxmox VE](https://img.shields.io/badge/Proxmox_VE-121821?style=flat-square&logo=proxmox&logoColor=f2b640)
+![Docker](https://img.shields.io/badge/Docker-121821?style=flat-square&logo=docker&logoColor=f2b640)
+![Linux](https://img.shields.io/badge/Linux-121821?style=flat-square&logo=linux&logoColor=f2b640)
+![Active Directory](https://img.shields.io/badge/Active_Directory-121821?style=flat-square&logo=microsoft&logoColor=f2b640)
 
 ### Redes y seguridad
 
-![OPNsense](https://img.shields.io/badge/OPNsense-D94F00?style=flat-square)
-![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
-![Wazuh](https://img.shields.io/badge/Wazuh-C0252C?style=flat-square)
-![Suricata](https://img.shields.io/badge/Suricata-FF6600?style=flat-square)
+![OPNsense](https://img.shields.io/badge/OPNsense-121821?style=flat-square)
+![WireGuard](https://img.shields.io/badge/WireGuard-121821?style=flat-square&logo=wireguard&logoColor=f2b640)
+![Wazuh](https://img.shields.io/badge/Wazuh-121821?style=flat-square)
+![Suricata](https://img.shields.io/badge/Suricata-121821?style=flat-square)
 
 ### Observabilidad y automatización
 
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-121821?style=flat-square&logo=prometheus&logoColor=f2b640)
+![Grafana](https://img.shields.io/badge/Grafana-121821?style=flat-square&logo=grafana&logoColor=f2b640)
+![Bash](https://img.shields.io/badge/Bash-121821?style=flat-square&logo=gnubash&logoColor=f2b640)
 
 ---
 
@@ -107,12 +118,12 @@ Editor web inspirado en **CTSS RUNOFF**, con vista previa en directo. Desplegado
 
 <p align="center">
   <a href="https://linkedin.com/in/amtraorek">
-    <img src="https://img.shields.io/badge/LinkedIn-amtraorek-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-121821?style=for-the-badge&logo=linkedin&logoColor=f2b640" alt="LinkedIn">
   </a>
   <a href="mailto:amtraorek@gmail.com">
-    <img src="https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo">
+    <img src="https://img.shields.io/badge/Correo-121821?style=for-the-badge&logo=gmail&logoColor=f2b640" alt="Correo">
   </a>
   <a href="https://www.amtraorek.es/">
-    <img src="https://img.shields.io/badge/Web-amtraorek.es-e0a83a?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Web personal">
+    <img src="https://img.shields.io/badge/amtraorek.es-121821?style=for-the-badge&logo=googlechrome&logoColor=f2b640" alt="Web personal">
   </a>
 </p>
