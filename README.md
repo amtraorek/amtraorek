@@ -35,11 +35,11 @@ Actualmente desarrollo [SecOps Lab](https://github.com/amtraorek/secops-lab) y [
 
 > **Activo** · *En desarrollo*
 
-**14 agentes Wazuh · Detección de intentos SSH reales**
+**SIEM · Honeypot · Threat Hunting**
 
-Monitorizo con **Wazuh** las alertas de los equipos de CoreLab. Incorporé una VM en **Google Compute Engine** que envía sus registros SSH a Wazuh y usa **Fail2ban** para bloquear intentos repetidos de acceso. Documenté el despliegue y exporté el dashboard de alertas SSH en **NDJSON**.
+Monitorizo con **Wazuh** los equipos de CoreLab y las máquinas de Google Cloud y Oracle Cloud. He desplegado **Cowrie** para analizar actividad real en SSH y Telnet y documentado dos investigaciones de Threat Hunting, una de ellas sobre muestras asociadas a Mirai. Utilizo VirusTotal para consultar hashes y AbuseIPDB para consultar y reportar IPs desde el honeypot.
 
-`Wazuh` · `Google Compute Engine` · `Fail2ban` · `Debian` · `OPNsense`
+`Wazuh` · `Cowrie` · `Oracle Cloud` · `Google Cloud` · `MITRE ATT&CK`
 
 ### [CoreLab — Homelab y monitorización externa](https://github.com/amtraorek/corelab)
 
@@ -78,6 +78,7 @@ Editor web inspirado en **CTSS RUNOFF**, con vista previa en directo. Desplegado
 ![AWS](https://img.shields.io/badge/AWS-121821?style=flat-square&logo=amazonwebservices&logoColor=f2b640)
 ![Microsoft Azure](https://img.shields.io/badge/Azure-121821?style=flat-square&logo=microsoftazure&logoColor=f2b640)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-121821?style=flat-square&logo=googlecloud&logoColor=f2b640)
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-121821?style=flat-square)
 
 ### Infraestructura y sistemas
 
